@@ -1,0 +1,32 @@
+{
+  "name": "apple-store-monitor-ts",
+  "version": "1.0.0",
+  "description": "Apple Store 产品库存监控工具 - TypeScript 版本",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "pnpm exec ts-node src/index.ts",
+    "config": "pnpm exec ts-node src/index.ts config",
+    "monitor": "pnpm exec ts-node src/index.ts start"
+  },
+  "keywords": [
+    "apple",
+    "store",
+    "monitor",
+    "typescript",
+    "nodejs"
+  ],
+  "author": "AI Assistant",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "commander": "^11.1.0",
+    "enquirer": "^2.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.2.0"
+  }
+}
